@@ -1,0 +1,5 @@
+{
+  "version": "1.0.0",
+  "description": "GUI and CLI tool for converting font files between common formats.",
+  "icon": "icon.png"
+}
